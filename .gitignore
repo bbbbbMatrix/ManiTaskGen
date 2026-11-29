@@ -1,7 +1,8 @@
 *.txt
 *.png
 
-!docs/assets/qr/*.png  # QR codes must ship in the repo (README embeds one)
+# QR codes must ship in the repo (README embeds one)
+!docs/assets/qr/*.png
 !requirements.txt
 !demo/requirements.txt
 
