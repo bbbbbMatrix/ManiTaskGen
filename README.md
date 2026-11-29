@@ -41,6 +41,18 @@ Everything runs offline: **no VLM is called** — object renaming and feasibilit
 voting are skipped, and outcome candidates are exported with
 `voting_status: "not_run"`.
 
+### 🗳 Optional GLM feasibility voting (text-only)
+
+Generation never calls a VLM, but the UI includes an **optional** voting pass
+for outcome candidates: paste an OpenAI-compatible API key (default
+Z.AI `glm-5.3-flash`) and click *Run GLM voting*. It votes on a
+**template-diverse sample** of candidates with N voters (different personas
+and sampling temperatures, majority decides), entirely from the scene-graph
+inventory (no rendering). Every vote is recorded with the **real model name**
+in `tasks.jsonl` (`votes`, `voter_model`, `voting_status`), unvoted candidates
+keep `voting_status: "not_run"`. The key is used for the request only and is
+never stored or logged.
+
 ### Run it locally
 
 ```bash
