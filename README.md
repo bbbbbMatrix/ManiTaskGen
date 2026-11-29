@@ -27,6 +27,13 @@ tasks for **any given scene**:
 
 ## 🖱️ Click-and-use web demo (no API key, no VLM, CPU-only)
 
+<p align="center">
+  <a href="https://maniacwallnut-manitaskgen.hf.space">
+    <img src="docs/assets/qr/qr_demo_space_small.png" alt="QR code to the ManiTaskGen demo Space" width="140"/>
+  </a><br/>
+  <sub>📱 scan to try the live demo · <a href="https://maniacwallnut-manitaskgen.hf.space">maniacwallnut-manitaskgen.hf.space</a></sub>
+</p>
+
 This repository ships a [Gradio](https://gradio.app) demo at **`demo/app.py`**:
 
 1. **Try the built-in example** — a tiny synthetic "demo studio" scene
