@@ -68,6 +68,8 @@ class GenerationResult:
         self.warnings = []
         self.jsonl_path = None
         self.stats = {}
+        self.graph = None  # kept in memory for optional voting (not exported)
+        self.voting_summary = None
 
 
 def _init_global_config():
@@ -234,6 +236,20 @@ def re_unreplaced(text: str) -> bool:
     return bool(leftovers)
 
 
+def export_jsonl(result) -> str:
+    """(Re)write tasks.jsonl for the current result state and return its path."""
+    scene_id = result.scene_id
+    os.makedirs(os.path.dirname(os.path.abspath(result.jsonl_path)), exist_ok=True)
+    with open(result.jsonl_path, "w", encoding="utf-8") as f:
+        for i, rec in enumerate(result.process_tasks):
+            rec = {"task_id": f"{scene_id}_process_{i:03d}", **rec}
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        for i, rec in enumerate(result.outcome_candidates):
+            rec = {"task_id": f"{scene_id}_outcome_{i:03d}", **rec}
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    return result.jsonl_path
+
+
 def run_generation(
     source: str,
     graph,
@@ -291,16 +307,12 @@ def run_generation(
             "available above."
         )
 
+    result.graph = graph
+
     # ---- export tasks.jsonl ----
     os.makedirs(work_dir, exist_ok=True)
     result.jsonl_path = os.path.join(work_dir, "tasks.jsonl")
-    with open(result.jsonl_path, "w", encoding="utf-8") as f:
-        for i, rec in enumerate(result.process_tasks):
-            rec = {"task_id": f"{scene_id}_process_{i:03d}", **rec}
-            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-        for i, rec in enumerate(result.outcome_candidates):
-            rec = {"task_id": f"{scene_id}_outcome_{i:03d}", **rec}
-            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    export_jsonl(result)
 
     result.stats = {
         "scene_id": scene_id,
