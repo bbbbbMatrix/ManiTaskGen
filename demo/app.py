@@ -187,7 +187,10 @@ def outcome_outputs(result, count):
             "come from object names before the first `_` (e.g. `book_red_0` "
             "→ book)._"
         )
-    title = "#### 🎯 Outcome-based task candidates · No VLM voting"
+    title = (
+        "#### 🎯 Outcome-based task candidates · No VLM voting "
+        "— paste your key in 🗳 panel below and run GLM voting"
+    )
     if result.voting_summary:
         vs = result.voting_summary
         title = (
@@ -327,7 +330,8 @@ def on_display_count_change(state, display_count):
         empty_cards = [gr.update(visible=False)] * MAX_CARDS
         return (
             *empty_cards, "",
-            "#### 🎯 Outcome-based task candidates · No VLM voting",
+            "#### 🎯 Outcome-based task candidates · No VLM voting "
+            "— paste your key in 🗳 panel below and run GLM voting",
             *empty_cards, "",
         )
     result = state["result"]
@@ -407,7 +411,7 @@ def build_ui():
                     process_note = gr.Markdown("")
 
                 outcome_title = gr.Markdown(
-                    "#### 🎯 Outcome-based task candidates · No VLM voting"
+                    "#### 🎯 Outcome-based task candidates · No VLM voting — paste your key in 🗳 panel below and run GLM voting"
                 )
                 with gr.Group():
                     outcome_cards = [
@@ -418,7 +422,8 @@ def build_ui():
                 jsonl_out = gr.File(label="Download results (tasks.jsonl)")
 
                 with gr.Accordion(
-                    "🗳 GLM feasibility voting (optional, text-only)", open=False
+                    "🗳 GLM feasibility voting (optional, text-only) — paste your key and click to filter candidates",
+                    open=True,
                 ):
                     gr.Markdown(
                         "Vote on a **template-diverse sample** of outcome "
