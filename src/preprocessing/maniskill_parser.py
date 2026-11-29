@@ -122,18 +122,12 @@ class ReplicaSceneParser(BaseRawSceneParser):
         glb_path = self.get_glb_path(name)
         collision_path = self.get_collision_path(name)
         glb = trimesh.load(glb_path)
-        geometries = list(glb.geometry.values())
 
-        node_name = next(key for key in glb.graph.nodes if key != "world")
-
-        transformed_vertices = trimesh.transform_points(
-            geometries[0].vertices, glb.graph[node_name][0]
-        )
-        bbox_min, bbox_max = np.min(transformed_vertices, axis=0), np.max(
-            transformed_vertices, axis=0
-        )
-
-        bbox = bbox_max - bbox_min
+        # Use the bounds of the whole scene (all geometries with their node
+        # transforms applied). The old code only used geometries[0] with an
+        # arbitrary graph node transform, which gave wrong sizes for any
+        # multi-mesh object (e.g. frl_apartment_tvstand).
+        bbox = glb.bounds[1] - glb.bounds[0]
         bbox = {"x_length": bbox[0], "y_length": bbox[2], "z_length": bbox[1]}
 
         motion_type = obj["motion_type"]

@@ -1,0 +1,10 @@
+{
+  "render_asset": "../../objects/remote.glb",
+  "mass": 0.5,
+  "COM": [
+    0,
+    0,
+    0
+  ],
+  "join_collision_meshes": false
+}

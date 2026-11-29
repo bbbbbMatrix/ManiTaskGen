@@ -11,6 +11,12 @@
 
 This is the official repository for the **ManiTaskGen** project. It Includes instructions on dataset downloading, environment setting up and commands for **ManiTaskGen** benchmarks and agent finetuning pipelines.
 
+> 🖱️ **Try it without installing anything heavy:** this repository also ships a
+> VLM-free, CPU-only Gradio demo (`demo/app.py`) — try the built-in example or
+> upload your own `scene.zip` and download the generated `tasks.jsonl`.
+> See the [root README](../README.md#️-click-and-use-web-demo-no-api-key-no-vlm-cpu-only)
+> for the scene-pack format and launch instructions.
+
 
 
 ## Core Features & Value Propositions

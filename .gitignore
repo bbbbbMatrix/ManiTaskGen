@@ -12,3 +12,8 @@ debug/
 *.obj
 replica_apt_0.json
 toy_scene_*.json
+
+# demo run artifacts and datasets (never commit these)
+output/
+latest_config/
+data/datasets/

@@ -19,8 +19,11 @@ from src.utils.config_manager import (
     get_config,
     get_outcome_based_task_generation_config,
 )
-from src.vlm_interaction.vlm_interactor import VLMInteractor
-from src.core.task_feasibility_evaluator import TaskFeasibilityEvaluator
+
+# NOTE: VLM-related imports (VLMInteractor / TaskFeasibilityEvaluator) are done
+# lazily inside VLMVoter.__init__ so that the no-VLM entry points (e.g. the
+# Gradio demo) can import and use OutcomeBasedTaskGenerator without the
+# VLMEvalKit dependency installed.
 
 import os
 import pickle
@@ -218,6 +221,12 @@ class VLMVoter:
 
     def __init__(self):
         # You have to set up your API keys and the environment variables first.
+
+        # Lazy imports: pulling these in at module level would force every
+        # consumer of this module (including the VLM-free demo) to install
+        # VLMEvalKit.
+        from src.vlm_interaction.vlm_interactor import VLMInteractor
+        from src.core.task_feasibility_evaluator import TaskFeasibilityEvaluator
 
         self.global_config = get_config()
         self.config = get_outcome_based_task_generation_config()
@@ -818,8 +827,8 @@ class OutcomeBasedTaskGenerator:
         )
         self.task_list = []
 
-        if task_pattern_file:
-            self.load_task_patterns(task_pattern_file)
+        # NOTE: patterns are already loaded above when task_pattern_file was
+        # given; calling load_task_patterns again would duplicate every pattern.
 
     def load_task_patterns(self, task_pattern_file: str):
         """
@@ -975,8 +984,23 @@ class OutcomeBasedTaskGenerator:
         return self.all_task_list
 
     def generate_task_with_all_patterns(self, task_num=None, desired_pattern_list=None):
+        """
+        Generate outcome-based task candidates by instantiating each (selected)
+        pattern against the current scene.
 
-        task_num = self.task_num_per_pattern if task_num is None else 1
+        Args:
+            task_num: number of candidates to generate per pattern. Defaults to
+                ``self.task_num_per_pattern``. Patterns that cannot be bound to
+                the scene simply contribute fewer (or zero) candidates.
+            desired_pattern_list: indices of the patterns to use. Defaults to
+                all loaded patterns.
+
+        Returns:
+            The accumulated list of candidates (also stored in ``self.task_list``).
+            Candidates whose pattern could not be instantiated on this scene are
+            skipped (previously they were appended with ``task_description=None``).
+        """
+        task_num = self.task_num_per_pattern if task_num is None else task_num
 
         desired_pattern_list = (
             desired_pattern_list
@@ -984,25 +1008,53 @@ class OutcomeBasedTaskGenerator:
             else [i for i in range(len(self.task_pattern_list))]
         )
 
+        # Accumulate candidates across patterns. (Previously this list was
+        # reset inside the loop, so only the last pattern's task survived.)
+        all_task_list = []
+
         for pattern in desired_pattern_list:
+            if not (0 <= pattern < len(self.task_pattern_list)):
+                glog.warning(f"Pattern index {pattern} is out of range, skipped.")
+                continue
             task_pattern = self.task_pattern_list[pattern]
-            self.task_list = []
-            task_description, relevant_platform_list, relevant_multlayer_list = (
-                task_pattern.generate_task_description(
+
+            pattern_task_list = []
+            pattern_description_set = set()
+            # random.sample inside generate_task_description draws different
+            # entities per call, so a few retries are usually enough to fill
+            # task_num candidates; patterns that cannot be fulfilled at all
+            # bail out quickly via the attempt cap.
+            max_attempts = max(task_num, 1) * 10
+            attempts = 0
+            while len(pattern_task_list) < task_num and attempts < max_attempts:
+                attempts += 1
+                (
+                    task_description,
+                    relevant_platform_list,
+                    relevant_multlayer_list,
+                ) = task_pattern.generate_task_description(
                     platform_list=self.platform_list,
                     multilayer_object_list=self.multilayer_object_list,
                     room_object_list=self.room_object_list,
                 )
-            )
-            new_ob_task = OutcomeBasedTask(
-                task_description=task_description,
-                task_pattern=task_pattern,
-                multi_layer_object_list=relevant_multlayer_list,
-                platform_list=relevant_platform_list,
-                room_object_list=self.room_object_list,
-            )
+                if task_description is None:
+                    # The pattern cannot be fulfilled by the given scene.
+                    continue
+                if task_description in pattern_description_set:
+                    continue
+                pattern_description_set.add(task_description)
+                new_ob_task = OutcomeBasedTask(
+                    task_description=task_description,
+                    task_pattern=task_pattern,
+                    multi_layer_object_list=relevant_multlayer_list,
+                    platform_list=relevant_platform_list,
+                    room_object_list=self.room_object_list,
+                )
+                pattern_task_list.append(new_ob_task)
 
-            self.task_list.append(new_ob_task)
+            all_task_list.extend(pattern_task_list)
+
+        self.task_list = all_task_list
 
         return self.task_list
 

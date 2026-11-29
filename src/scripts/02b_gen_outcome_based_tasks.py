@@ -1,30 +1,21 @@
 # %%
 import os
 import sys
-import sapien
 import argparse
 
 
-scene = sapien.Scene()
 script_dir = os.path.dirname(os.path.abspath(__file__))
 # sys.path.append("d:/workplace/scene_graph/task_generation/")
-from src.preprocessing import (
-    visualize_scene_sapien,
-    RawSceneParserFactory,
-    renaming_engine,
-)
-from src.geometry.convex_hull_processor import ConvexHullProcessor_2d
-from src.utils.image_renderer import image_render_processor
-from src.utils import visualization_tools
+# NOTE: VLM-only imports (visualize_scene_sapien / VLMVoter /
+# TaskFeasibilityEvaluator / vlm_interactor) are deferred to the point of use
+# so that ``--skip_vlm_vote`` can run without VLMEvalKit or Vulkan installed.
+from src.preprocessing import RawSceneParserFactory
 from src.utils.config_manager import ConfigManager
-from src.core import gen_scene_graph, process_based_task_generation, benchmark_executor
+from src.core import gen_scene_graph
 from src.core.outcome_based_task_generation import (
     OutcomeBasedTaskGenerator,
-    VLMVoter,
     OutcomeBasedTaskPattern,
 )
-from src.core.task_feasibility_evaluator import TaskFeasibilityEvaluator
-from src.vlm_interaction import vlm_interactor
 
 
 import pickle
@@ -104,6 +95,15 @@ def parse_arguments():
         help="Directory to save outputs like images and logs.",
     )
 
+    parser.add_argument(
+        "--skip_vlm_vote",
+        action="store_true",
+        default=False,
+        help="Skip VLM feasibility voting entirely (no API keys, no SAPIEN "
+        "render scene needed). All successfully-bound candidates are written "
+        "out with voting_status='not_run'.",
+    )
+
     return parser.parse_args()
 
 
@@ -158,12 +158,20 @@ def main(args):
 
 
     scene_graph_pkl_load_path = main_config.scene_graph_pkl_load_path
- 
+
     rename_dict_path = main_config.rename_dict_path
 
+    skip_vlm_vote = bool(getattr(args, "skip_vlm_vote", False))
 
-    sapien_scene_manager = visualize_scene_sapien.SapienSceneManager()
-    scene = sapien_scene_manager.create_scene()
+    # The SAPIEN render scene is only needed for VLM voting images (and the
+    # renaming engine). When voting is skipped, do not create it at all so the
+    # entry can run on CPU-only machines without Vulkan.
+    scene = None
+    if not skip_vlm_vote:
+        from src.preprocessing import visualize_scene_sapien
+
+        sapien_scene_manager = visualize_scene_sapien.SapienSceneManager()
+        scene = sapien_scene_manager.create_scene()
 
     # 2 Generate the scene graph
     scene_graph = None
@@ -192,10 +200,34 @@ def main(args):
         rename_dict = {}
 
     scene_graph.rename_all_features(rename_dict)
-    scene_graph.corresponding_scene = scene
+    if scene is not None:
+        scene_graph.corresponding_scene = scene
     outcome_based_task_generator = OutcomeBasedTaskGenerator(scene_graph=scene_graph)
     outcome_based_task_generator.load_task_patterns(main_config.manitaskot_pattern_file)
     outcome_based_task_generator.generate_task_with_all_patterns()
+
+    output_dir = main_config.outcome_based_task_txt_save_path
+    os.makedirs(os.path.dirname(os.path.abspath(output_dir)), exist_ok=True)
+
+    if skip_vlm_vote:
+        # Vote-free mode: keep every successfully-bound candidate and record
+        # that voting has not been run.
+        candidates = outcome_based_task_generator.task_list
+        skipped = 0
+        with open(output_dir, "w") as f:
+            for task in candidates:
+                if task.task_description is None:
+                    skipped += 1
+                    continue
+                f.write(f"[voting_status: not_run] {task}\n")
+        glog.info(
+            f"Skipped VLM voting. Wrote {len(candidates) - skipped} candidates "
+            f"({skipped} unbindable pattern instantiations dropped) to {output_dir}"
+        )
+        return
+
+    from src.core.outcome_based_task_generation import VLMVoter
+
     vlm_voter = VLMVoter()
 
     feasible_task_list = []
@@ -204,7 +236,6 @@ def main(args):
         if task_is_feasible:
             feasible_task_list.append(task)
 
-    output_dir = main_config.outcome_based_task_txt_save_path
     with open(output_dir, "w") as f:
         for task in feasible_task_list:
             f.write(str(task) + "\n")

@@ -1,0 +1,262 @@
+{
+  "stage_instance": {
+    "template_name": "stages/demo_room"
+  },
+  "object_instances": [
+    {
+      "template_name": "objects/desk",
+      "motion_type": "STATIC",
+      "translation": [
+        -1.5,
+        0.0,
+        1.0
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/table",
+      "motion_type": "STATIC",
+      "translation": [
+        0.0,
+        0.0,
+        -0.9
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/shelf",
+      "motion_type": "STATIC",
+      "translation": [
+        1.6,
+        0.0,
+        1.2
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/counter",
+      "motion_type": "STATIC",
+      "translation": [
+        2.0,
+        0.0,
+        -1.5
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/laptop",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        -1.75,
+        0.75,
+        1.0
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/book_red",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        -1.2,
+        0.75,
+        1.15
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/book_red",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        -1.2,
+        0.75,
+        0.85
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/mug",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        -1.45,
+        0.75,
+        0.8
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/bowl",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        -0.15,
+        0.45,
+        -0.9
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/remote",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        0.2,
+        0.45,
+        -1.0
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/book_green",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        1.4000000000000001,
+        0.3,
+        1.2
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/cereal_box",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        1.8,
+        0.3,
+        1.2
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/book_blue",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        1.4500000000000002,
+        0.75,
+        1.2
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/plant_pot",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        1.8,
+        0.75,
+        1.2
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/mug",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        1.6,
+        1.2,
+        1.2
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/toaster",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        1.8,
+        0.9,
+        -1.5
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "template_name": "objects/book_red",
+      "motion_type": "DYNAMIC",
+      "translation": [
+        2.3,
+        0.9,
+        -1.5
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}
