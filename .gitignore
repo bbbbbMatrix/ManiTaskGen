@@ -1,6 +1,9 @@
 *.txt
 *.png
 
+!requirements.txt
+!demo/requirements.txt
+
 !task_generation/result/*.txt
 !task_generation/result/*.png
 scene_datasets/replica_cad_dataset/

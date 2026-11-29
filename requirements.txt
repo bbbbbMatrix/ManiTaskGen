@@ -4,14 +4,17 @@
 # For the full paper pipeline (VLM renaming / voting / benchmarking), use
 # `bash install.sh` (installs config/requirements_minimal.txt + VLMEvalKit).
 
-gradio>=4.44.0
+gradio>=4.44.0,<5
+huggingface_hub<1.0  # gradio 4.x needs the legacy HfFolder API
+pydantic>=2.9,<2.10  # 2.10+ emits JSON-schema bools that break gradio 4.x
+fastapi==0.111.1  # newer starlette/fastapi break gradio 4.x templating
 
 # Setuptools pin: sapien still imports pkg_resources (removed in setuptools>=81)
 setuptools<81
 
 # Core task-generation stack (scene parsing, scene graph, task generation)
 sapien==3.0.0b1
-trimesh>=3.9.0
+trimesh>=3.9.0,<5
 scipy>=1.7.0
 shapely==2.0.6
 rtree>=1.0.0
