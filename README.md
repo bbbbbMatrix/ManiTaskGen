@@ -107,9 +107,9 @@ scene.zip
 ### Modify the built-in example and re-upload
 
 ```bash
-# download example_scene.zip from the demo page, then:
-unzip example_scene.zip -d my_scene && cd my_scene
-# 1. edit configs/scenes/demo_studio.scene_instance.json
+# download the sample scene.zip (AI2THOR FloorPlan1) from the demo page, then:
+unzip floorplan1_scene.zip -d my_scene && cd my_scene
+# 1. edit configs/scenes/iTHOR/FloorPlan1_physics.scene_instance.json
 #    - move an object: change its "translation"
 #    - remove one: delete its entry (and optionally its glb/config files)
 # 2. re-zip (keeping the layout) and upload to the demo
@@ -153,7 +153,10 @@ scene (CPU-only machines) and writes every successfully-bound candidate with
 │   ├── pipeline.py        # parse → scene graph → tasks → tasks.jsonl
 │   ├── scene_pack.py      # safe zip handling + asset verification
 │   ├── build_example_scene.py  # regenerates demo/assets/example_scene(.zip)
-│   └── assets/example_scene.zip
+│   └── assets/
+│       ├── floorplan1_scene(.zip) # built-in sample: AI2THOR FloorPlan1_physics,
+│       │                          # objects pre-renamed via floorplan1_rename_dict.json
+│       └── example_scene.zip     # legacy primitive 'demo studio' pack
 ├── config/                # runtime configuration
 ├── data/templates/        # ManiTaskOT-200 templates + prompt files
 ├── src/
@@ -167,8 +170,13 @@ scene (CPU-only machines) and writes every successfully-bound candidate with
 
 ## Notes & licenses
 
-- The built-in example scene is generated from primitive geometry
-  (`demo/build_example_scene.py`) and freely redistributable.
+- The built-in demo sample is the AI2THOR iTHOR `FloorPlan1_physics` scene
+  (© Allen Institute for Artificial Intelligence, research use; obtained via
+  the ManiSkill AI2THOR release), with every object renamed to
+  `<category>_<id>` (`demo/assets/floorplan1_rename_dict.json`, applied by
+  `scripts/rename_scene_zip.py`) so task instructions name real object types.
+- The legacy primitive 'demo studio' pack (`demo/build_example_scene.py`)
+  is freely redistributable.
 - [ReplicaCAD](https://aihabitat.org/datasets/replica_cad/) assets
   (CC-BY-NC 4.0, by Meta) are **not** included in this repository; download
   them via `scripts/download_habitat_datasets.py` for paper experiments.

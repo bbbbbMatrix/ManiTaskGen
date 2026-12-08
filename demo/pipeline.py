@@ -42,10 +42,18 @@ from src.core.outcome_based_task_generation import (  # noqa: E402
 from scene_pack import ScenePackError, scene_id_from_entry  # noqa: E402
 
 BUILTIN_PACK_DIR = os.path.join(
-    REPO_ROOT, "demo", "assets", "example_scene"
+    REPO_ROOT, "demo", "assets", "floorplan1_scene"
 )
+# Renamed AI2THOR iTHOR FloorPlan1_physics pack: every object template was
+# renamed to '<category>_<id>' (see demo/assets/floorplan1_rename_dict.json,
+# applied by scripts/rename_scene_zip.py in place of the VLM RenamingEngine),
+# so outcome-based categories (text before the first '_') are object types.
 BUILTIN_ENTRY = os.path.join(
-    BUILTIN_PACK_DIR, "configs", "scenes", "demo_studio.scene_instance.json"
+    BUILTIN_PACK_DIR,
+    "configs",
+    "scenes",
+    "iTHOR",
+    "FloorPlan1_physics.scene_instance.json",
 )
 PATTERN_FILE = os.path.join(REPO_ROOT, "data", "templates", "manitask_ot200.txt")
 

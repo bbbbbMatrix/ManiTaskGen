@@ -24,6 +24,7 @@ ALLOW = [
     "demo/**",
     "scripts/build_apt0_scene_zip.py",
     "scripts/build_ai2thor_scene_zip.py",
+    "scripts/rename_scene_zip.py",
     "docs/**",
 ]
 DENY = [

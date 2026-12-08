@@ -46,7 +46,7 @@ from scene_pack import (  # noqa: E402
 )
 from glm_voter import DEFAULT_MODEL, vote_on_candidates  # noqa: E402
 
-EXAMPLE_ZIP = os.path.join(DEMO_DIR, "assets", "example_scene.zip")
+EXAMPLE_ZIP = os.path.join(DEMO_DIR, "assets", "floorplan1_scene.zip")
 UPLOAD_ROOT = os.path.join(REPO_ROOT, "output", "demo_uploads")
 MAX_CARDS = 8  # per-category task cards in the UI (rest goes to tasks.jsonl)
 
@@ -365,12 +365,15 @@ def build_ui():
                     )
                 with gr.Accordion("Built-in example", open=False):
                     gr.Markdown(
-                        "A small synthetic 'demo studio' (desk, low table, "
-                        "3-layer shelf, counter + 12 small items). Tiny, "
-                        "license-free, great for a first try."
+                        "AI2THOR iTHOR **FloorPlan1_physics** kitchen scene "
+                        "(85 objects: cabinets, drawers, stove, fridge, "
+                        "tableware…). All objects were pre-renamed to "
+                        "`<category>_<id>` so task instructions name real "
+                        "object types. Download the zip and re-upload it to "
+                        "try the upload path."
                     )
                     example_zip = gr.File(
-                        label="Download example_scene.zip",
+                        label="Download sample scene.zip (FloorPlan1, renamed)",
                         value=EXAMPLE_ZIP,
                         interactive=False,
                     )

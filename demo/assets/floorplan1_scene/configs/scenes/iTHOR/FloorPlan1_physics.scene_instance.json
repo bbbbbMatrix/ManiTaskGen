@@ -1,0 +1,1708 @@
+{
+  "stage_instance": {
+    "template_name": "stages/iTHOR/FloorPlan1_physics"
+  },
+  "translation_origin": "asset_local",
+  "object_instances": [
+    {
+      "template_name": "objects/tomato_1",
+      "translation": [
+        0.3850001394748688,
+        1.13701331615448,
+        -0.812004804611206
+      ],
+      "rotation": [
+        1.0,
+        -5.731107012252323e-05,
+        -7.361109965131618e-06,
+        -1.433659144822741e-05
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/burner_1",
+      "translation": [
+        0.03610000014305115,
+        0.9150999784469604,
+        -2.3722000122070312
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/stoveknob_2",
+      "translation": [
+        0.32899999618530273,
+        0.8813999891281128,
+        -2.1875998973846436
+      ],
+      "rotation": [
+        0.9238795638084412,
+        0.3826834559440613,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/winebottle_1",
+      "translation": [
+        1.0010086297988892,
+        1.6450135707855225,
+        -2.583836317062378
+      ],
+      "rotation": [
+        1.0,
+        1.3006894050704432e-06,
+        -1.2546777725219727e-05,
+        2.9431060966089717e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/book_1",
+      "translation": [
+        -0.1549997478723526,
+        1.0993976593017578,
+        0.6170005202293396
+      ],
+      "rotation": [
+        0.3760114014148712,
+        -8.538484053133288e-07,
+        -0.9266150593757629,
+        2.65615767602867e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_9",
+      "translation": [
+        -0.949999988079071,
+        0.39399999380111694,
+        -2.2009999752044678
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/stoveknob_4",
+      "translation": [
+        0.48350000381469727,
+        0.8813999891281128,
+        -2.1875998973846436
+      ],
+      "rotation": [
+        0.9238795638084412,
+        0.3826834559440613,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_6",
+      "translation": [
+        1.5609999895095825,
+        0.8396000266075134,
+        0.2045000046491623
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071068286895752,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0000004768371582
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/bin_1",
+      "translation": [
+        1.934999704360962,
+        -0.00228746235370636,
+        2.029000759124756
+      ],
+      "rotation": [
+        0.7071071863174438,
+        -1.9755690061629139e-07,
+        0.7071064710617065,
+        2.039596580516445e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/bowl_1",
+      "translation": [
+        -0.2731872498989105,
+        1.1010280847549438,
+        -0.7532859444618225
+      ],
+      "rotation": [
+        1.0,
+        5.957822395430412e-06,
+        -3.8072457755333744e-06,
+        -1.3102312550472561e-06
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_8",
+      "translation": [
+        1.5604000091552734,
+        0.3310000002384186,
+        -0.19699999690055847
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071068286895752,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0000004768371582
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/toaster_1",
+      "translation": [
+        1.8350030183792114,
+        0.9000285267829895,
+        0.13400031626224518
+      ],
+      "rotation": [
+        0.7071121335029602,
+        -7.30506144464016e-09,
+        -0.7071014642715454,
+        3.026798367500305e-08
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/plate_1",
+      "translation": [
+        -0.9560005068778992,
+        1.6460683345794678,
+        -2.6061997413635254
+      ],
+      "rotation": [
+        1.0,
+        0.00024766349815763533,
+        5.8951618484570645e-06,
+        0.00018497207202017307
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_9",
+      "translation": [
+        -0.7199999690055847,
+        2.015000104904175,
+        -2.4600000381469727
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/stoveknob_1",
+      "translation": [
+        0.022000014781951904,
+        0.8813999891281128,
+        -2.1875998973846436
+      ],
+      "rotation": [
+        0.9238795638084412,
+        0.3826834559440613,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_1",
+      "translation": [
+        -0.6800000071525574,
+        0.4949999749660492,
+        -2.200000047683716
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/mug_1",
+      "translation": [
+        1.7607927322387695,
+        0.9000897407531738,
+        -0.6206093430519104
+      ],
+      "rotation": [
+        1.0,
+        -2.4095641038002213e-06,
+        -6.192828550410923e-06,
+        -4.281827841623453e-06
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/island_1",
+      "translation": [
+        -0.0,
+        0.0,
+        0.19999998807907104
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/ceilinglight_1",
+      "translation": [
+        1.1999999284744263,
+        2.5,
+        -0.29999998211860657
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_2",
+      "translation": [
+        1.5604000091552734,
+        0.6552000045776367,
+        -0.19699999690055847
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071068286895752,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/statue_1",
+      "translation": [
+        -1.9550395011901855,
+        0.18089324235916138,
+        -2.5430285930633545
+      ],
+      "rotation": [
+        1.0,
+        1.594889909029007e-07,
+        -3.7280842661857605e-06,
+        0.00023866817355155945
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/window_1",
+      "translation": [
+        0.5400000214576721,
+        2.5950000286102295,
+        -1.5
+      ],
+      "rotation": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/stoveknob_3",
+      "translation": [
+        0.18310000002384186,
+        0.8813999891281128,
+        -2.1875998973846436
+      ],
+      "rotation": [
+        0.9238795638084412,
+        0.3826834559440613,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/uppercabinet_1",
+      "translation": [
+        -0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/stool_1",
+      "translation": [
+        -0.7430244088172913,
+        0.0006095170974731445,
+        0.5636886954307556
+      ],
+      "rotation": [
+        0.5968290567398071,
+        0.0055229621939361095,
+        -0.8022945523262024,
+        0.009383955970406532
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/bread_1",
+      "translation": [
+        0.522383451461792,
+        1.1704490184783936,
+        -0.028279855847358704
+      ],
+      "rotation": [
+        1.0,
+        -1.3611871452212654e-07,
+        8.979463217428929e-08,
+        4.818114121007966e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/door_2",
+      "translation": [
+        -2.4000000953674316,
+        0.0,
+        0.3999999761581421
+      ],
+      "rotation": [
+        0.7071068286895752,
+        -8.659561265171044e-17,
+        -0.7071068286895752,
+        -8.659561265171044e-17
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/dishsponge_1",
+      "translation": [
+        1.9376826286315918,
+        0.7527461647987366,
+        -1.7105848789215088
+      ],
+      "rotation": [
+        0.9659243226051331,
+        0.0008119476842693985,
+        0.2588232457637787,
+        0.0003940823080483824
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/burner_4",
+      "translation": [
+        0.4652000069618225,
+        0.9150999784469604,
+        -2.371999979019165
+      ],
+      "rotation": [
+        -3.576278402306343e-07,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/ceilinglight_4",
+      "translation": [
+        0.44999998807907104,
+        2.5,
+        2.0
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/dishwasher_1",
+      "translation": [
+        1.5499999523162842,
+        0.4480000138282776,
+        -0.7179999947547913
+      ],
+      "rotation": [
+        0.7072240114212036,
+        -0.7069895267486572,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        100.0,
+        76.63871002197266,
+        94.05799865722656
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/faucet_1",
+      "translation": [
+        2.1510000228881836,
+        0.906000018119812,
+        -1.4989999532699585
+      ],
+      "rotation": [
+        0.7071073055267334,
+        0.0,
+        -0.707106351852417,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/coffeemachine_1",
+      "translation": [
+        1.9780069589614868,
+        0.9000375866889954,
+        -0.1890517622232437
+      ],
+      "rotation": [
+        0.7071141600608826,
+        -1.2096947102691047e-05,
+        -0.7070995569229126,
+        3.0308958230307326e-05
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/soapbottle_1",
+      "translation": [
+        1.9914923906326294,
+        0.8998110294342041,
+        -2.0323095321655273
+      ],
+      "rotation": [
+        1.0,
+        1.8299777366337366e-05,
+        -6.889021619826963e-07,
+        -1.883272489067167e-06
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/window_2",
+      "translation": [
+        2.2300000190734863,
+        1.4299999475479126,
+        -1.2039999961853027
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_5",
+      "translation": [
+        1.5499999523162842,
+        0.4949999749660492,
+        0.3799999952316284
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071068286895752,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/ceilinglight_3",
+      "translation": [
+        -0.5999999642372131,
+        2.5,
+        -1.5999999046325684
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/lightfixture_3",
+      "translation": [
+        0.09999999403953552,
+        2.5,
+        0.0
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/shelf_1",
+      "translation": [
+        -1.7510111331939697,
+        0.0068489909172058105,
+        -2.5600056648254395
+      ],
+      "rotation": [
+        1.0,
+        -9.711098982734256e-07,
+        -1.6152005628100596e-05,
+        2.7917914735553495e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_3",
+      "translation": [
+        1.5499999523162842,
+        0.4949999749660492,
+        -1.9649999141693115
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071068286895752,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/lettuce_1",
+      "translation": [
+        1.8069932460784912,
+        0.973751425743103,
+        -0.9429957866668701
+      ],
+      "rotation": [
+        0.62095046043396,
+        -1.7167330952361226e-05,
+        0.7838498950004578,
+        4.015240119770169e-05
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_3",
+      "translation": [
+        -0.949999988079071,
+        0.7081000208854675,
+        -2.200200080871582
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/sink_1",
+      "translation": [
+        1.899999976158142,
+        0.9649999737739563,
+        -1.5
+      ],
+      "rotation": [
+        0.7071068286895752,
+        -8.659561265171044e-17,
+        -0.7071068286895752,
+        -8.659561265171044e-17
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_2",
+      "translation": [
+        -0.6800000071525574,
+        2.015000104904175,
+        -2.4600000381469727
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/lightfixture_2",
+      "translation": [
+        0.09999999403953552,
+        2.5,
+        0.5
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/lightswitch_1",
+      "translation": [
+        -2.3299999237060547,
+        1.309000015258789,
+        -0.1599999964237213
+      ],
+      "rotation": [
+        0.7071078419685364,
+        0.0,
+        0.7071057558059692,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/potato_1",
+      "translation": [
+        1.655700445175171,
+        0.9333281517028809,
+        -2.1505982875823975
+      ],
+      "rotation": [
+        0.9238800406455994,
+        1.1051277397200465e-05,
+        0.38268235325813293,
+        2.0010079424537253e-06
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/creditcard_4",
+      "translation": [
+        0.463664710521698,
+        1.1003453731536865,
+        0.865269660949707
+      ],
+      "rotation": [
+        0.914127767086029,
+        9.681690471552429e-07,
+        0.40542617440223694,
+        -9.285683972848346e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/counter_1",
+      "translation": [
+        1.8799999952316284,
+        0.0,
+        0.07999999821186066
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/vase_2",
+      "translation": [
+        -1.5619940757751465,
+        0.5563979744911194,
+        -2.4999983310699463
+      ],
+      "rotation": [
+        1.0,
+        -2.4080376533675008e-05,
+        9.579210745869204e-05,
+        -1.9425973732722923e-05
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/fridge_1",
+      "translation": [
+        2.0969998836517334,
+        0.0,
+        1.0720000267028809
+      ],
+      "rotation": [
+        0.7071070075035095,
+        0.0,
+        -0.7071066498756409,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/saltshaker_1",
+      "translation": [
+        -0.3467763066291809,
+        0.9000809192657471,
+        -2.5668752193450928
+      ],
+      "rotation": [
+        1.0,
+        -1.0857406778086443e-05,
+        -1.7434356323065003e-06,
+        4.492489551921608e-06
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/stove_1",
+      "translation": [
+        0.25,
+        0.0,
+        -2.5
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/houseplant_1",
+      "translation": [
+        1.9487521648406982,
+        0.8894872069358826,
+        -2.520864963531494
+      ],
+      "rotation": [
+        0.998916745185852,
+        2.6006221105490113e-06,
+        -0.046533871442079544,
+        2.086200936446403e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/apple_1",
+      "translation": [
+        0.4651530981063843,
+        1.151225209236145,
+        0.47573569416999817
+      ],
+      "rotation": [
+        0.9999996423721313,
+        0.0008887824951671064,
+        -4.1662973071510123e-10,
+        -0.00017358679906465113
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/doorframe_2",
+      "translation": [
+        -2.3975000381469727,
+        0.0,
+        0.3999999761581421
+      ],
+      "rotation": [
+        0.7071068286895752,
+        -8.659561265171044e-17,
+        -0.7071068286895752,
+        -8.659561265171044e-17
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_5",
+      "translation": [
+        -0.949999988079071,
+        0.8327999711036682,
+        -2.197000026702881
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_7",
+      "translation": [
+        1.8499999046325684,
+        2.015000104904175,
+        0.3799999952316284
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071068286895752,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/peppershaker_1",
+      "translation": [
+        -0.30002671480178833,
+        0.9000858068466187,
+        -2.465442180633545
+      ],
+      "rotation": [
+        1.0,
+        -1.247428917849902e-05,
+        -4.038214228785364e-06,
+        2.6411253202240914e-06
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/burner_3",
+      "translation": [
+        0.4652000069618225,
+        0.9150999784469604,
+        -2.5759999752044678
+      ],
+      "rotation": [
+        -3.576278402306343e-07,
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_8",
+      "translation": [
+        0.7278000116348267,
+        2.015000104904175,
+        -2.4600000381469727
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/microwave_1",
+      "translation": [
+        0.23699823021888733,
+        1.6890227794647217,
+        -2.5251078605651855
+      ],
+      "rotation": [
+        1.0,
+        -6.51925802230835e-09,
+        6.334390491247177e-06,
+        -7.450580596923828e-09
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_6",
+      "translation": [
+        1.1799999475479126,
+        0.4949999749660492,
+        -2.200000047683716
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_4",
+      "translation": [
+        1.5609999895095825,
+        0.8396000266075134,
+        -0.19709999859333038
+      ],
+      "rotation": [
+        0.7071068286895752,
+        0.0,
+        -0.7071068286895752,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/butterknife_1",
+      "translation": [
+        0.41180774569511414,
+        1.1053320169448853,
+        -0.46201619505882263
+      ],
+      "rotation": [
+        0.7071047425270081,
+        -7.333526809816249e-06,
+        -5.093365871289279e-06,
+        0.7071088552474976
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/egg_1",
+      "translation": [
+        2.0371663570404053,
+        0.8123282790184021,
+        1.24473237991333
+      ],
+      "rotation": [
+        0.4564969539642334,
+        -0.6674697995185852,
+        0.45546796917915344,
+        -0.372348815202713
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/door_1",
+      "translation": [
+        0.19999998807907104,
+        0.0,
+        2.5
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/burner_2",
+      "translation": [
+        0.03610000014305115,
+        0.9150999784469604,
+        -2.576200008392334
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/kettle_1",
+      "translation": [
+        -1.0373411178588867,
+        0.9045760631561279,
+        -2.596278190612793
+      ],
+      "rotation": [
+        1.0,
+        -8.195673331101716e-07,
+        2.0017872884636745e-05,
+        -1.799446067707322e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cup_1",
+      "translation": [
+        -0.37134891748428345,
+        1.6447508335113525,
+        -2.5791823863983154
+      ],
+      "rotation": [
+        1.0,
+        0.0001888815313577652,
+        -8.538845577277243e-05,
+        0.00012782402336597443
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/ceilinglight_2",
+      "translation": [
+        1.5999999046325684,
+        2.5,
+        -1.5999999046325684
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/papertowel_1",
+      "translation": [
+        2.0628554821014404,
+        1.0074596405029297,
+        -0.8149975538253784
+      ],
+      "rotation": [
+        1.0,
+        -0.0001122121320804581,
+        0.00012123191118007526,
+        -0.0001309338549617678
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/doorframe_1",
+      "translation": [
+        0.19999998807907104,
+        0.0,
+        2.450000047683716
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/pot_19",
+      "translation": [
+        1.2190004587173462,
+        0.9008853435516357,
+        -2.3560004234313965
+      ],
+      "rotation": [
+        1.0,
+        5.339541075954912e-07,
+        -3.229455614928156e-06,
+        5.190761953599576e-07
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/vase_3",
+      "translation": [
+        -1.9880290031433105,
+        0.5554752349853516,
+        -2.4870100021362305
+      ],
+      "rotation": [
+        1.0,
+        -1.8445020032231696e-05,
+        -7.195770740509033e-05,
+        2.1047023892606376e-06
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/spatula_1",
+      "translation": [
+        -0.381003201007843,
+        0.9075953364372253,
+        -2.3330001831054688
+      ],
+      "rotation": [
+        -0.13053886592388153,
+        -0.0001917958870762959,
+        0.9914432168006897,
+        -7.430557889165357e-05
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/ceilinglight_5",
+      "translation": [
+        -1.7999999523162842,
+        2.5,
+        -0.19999998807907104
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/paper_1",
+      "translation": [
+        -0.24004223942756653,
+        1.1039999723434448,
+        0.6150000095367432
+      ],
+      "rotation": [
+        0.7071067094802856,
+        -0.7071068286895752,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/pan_22",
+      "translation": [
+        -0.7211803793907166,
+        0.8999906778335571,
+        -2.4154086112976074
+      ],
+      "rotation": [
+        0.9999995231628418,
+        -0.0008471717010252178,
+        -9.177890024147928e-05,
+        0.0004774322151206434
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/bottle_1",
+      "translation": [
+        -1.539987325668335,
+        0.8862326741218567,
+        -2.5399835109710693
+      ],
+      "rotation": [
+        1.0,
+        0.00012039969442412257,
+        0.0001269169442821294,
+        3.138833926641382e-05
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/stool_1",
+      "translation": [
+        -0.7027443051338196,
+        0.0006107091903686523,
+        -0.5144333839416504
+      ],
+      "rotation": [
+        0.8428105711936951,
+        0.008495069108903408,
+        -0.5381002426147461,
+        0.006812462117522955
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/cabinet_4",
+      "translation": [
+        1.6852999925613403,
+        2.015000104904175,
+        -2.4616000652313232
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_7",
+      "translation": [
+        -0.949999988079071,
+        0.5600000023841858,
+        -2.2011001110076904
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/lightfixture_1",
+      "translation": [
+        0.09999999403953552,
+        2.5,
+        -0.5
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    },
+    {
+      "template_name": "objects/drawer_1",
+      "translation": [
+        -0.949999988079071,
+        0.22100000083446503,
+        -2.2009999752044678
+      ],
+      "rotation": [
+        1.0,
+        0.0,
+        -0.0,
+        -0.0
+      ],
+      "non_uniform_scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "motion_type": "STATIC"
+    }
+  ]
+}
